@@ -18,7 +18,7 @@ float calculatescholarship(float cgpa,float amount){
         }
     }
     float calculateversityfee(float amount){
-        return 10*amount+amount;
+        return 0.1*amount+amount;
     }
     int main(){
         float credithour,cgpa,creditfee,scholarship,varsityfee,totalPay;
