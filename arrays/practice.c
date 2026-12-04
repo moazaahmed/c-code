@@ -1,23 +1,27 @@
 #include <stdio.h>
 int main(){
-    int i,n;
-    scanf("%d",&n);
-    int ar[n];
-    int *ptr=ar;
-    for(i=0;i<n;i++){
-        scanf("%d",ar+i);
-    }
-    int even=0;
-    int odd=0;
-    for(i=0;i<n;i++){
-        if(*(ar+i)%2==0){
-            even++;
+    int i,j,m,n;
+    scanf("%d%d",&m,&n);
+    int ar[m][n];
+    for(i=0;i<m;i++){
+        for(j=0;j<n;j++){
+            scanf("%d",&ar[i][j]);
         }
-        else
-        odd++;
     }
-    printf("even count= %d\n", even);
-    printf("odd count= %d", odd);
+    int flag=1;
+     for(i=0;i<m;i++){
+        for(j=0;j<n;j++){
+            if(ar[i][j]!=-ar[j][i]){
+            flag=0;
+            break;
+            }
+        }
+    }
+    if(flag==1)
+    printf("skew");
+    else
+    printf("not skew");
+    return 0;
 }
 
 
