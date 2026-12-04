@@ -126,7 +126,7 @@ void fact(){
     int i,n;
     long long fact=1;
     for(i=0;i<=n;i++){
-        fact=fact+i;
+        fact=fact*i;
     }
     printf("%llu", fact);
 }
@@ -140,7 +140,7 @@ void fibonacci(){
     for(i=1;i<=n;i++){
         printf("%d", a);
         if(i<n){
-            c=a=b;
+            c=a+b;
             a=b;
             b=c;
         }

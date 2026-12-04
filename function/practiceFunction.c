@@ -1,32 +1,30 @@
 #include<stdio.h>
-int calculatemaxrow(int m,int n,int ar[m][n]){
-    int maxsum;
-    int row;
-    for(int i=0;i<m;i++){
-        int sum=0;
-        for(int j=0;j<n;j++){
-            sum+=ar[i][j];
-        }
-    if(sum>maxsum){
-        maxsum=sum;
-        row=i;
+int calculateprime(int n){
+    int i;
+    int prime=0;
+    if(n<0){
+        printf("invalid input");
+        return 0;
     }
-}
-return row;
+    else if(n<2){
+        prime=0;
+    }
+    for(i=2;i<n;i++){
+        if(n%i==0){
+            prime=1;
+        }
+    }
+    if(prime==0){
+        printf("prime");
+    }
+    else
+    printf("not prime");
 }
 int main(){
-    int i,j,m,n;
-    scanf("%d%d",&m,&n);
-    int ar[m][n];
-    for(i=0;i<m;i++){
-        for(j=0;j<n;j++){
-            scanf("%d",&ar[i][j]);
-        }
-    }
-    int maxrow=calculatemaxrow(m,n,ar);
-    printf("max row is: %d\n",maxrow+1);
-    printf("the row is: ");
-    for(j=0;j<n;j++){
-        printf("%d ",ar[maxrow][j]);
+    int choice;
+    while(choice!=0){
+        printf("")
     }
 }
+
+
