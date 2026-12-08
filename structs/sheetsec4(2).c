@@ -17,10 +17,10 @@ struct bank{
     int branchcount;
 };
 int main(){
-    struct bank banks[100];
     int n;
     printf("enter number of banks");
     scanf("%d",&n);
+    struct bank banks[n];
     int i,j,k;
     for(i=0;i<n;i++){
         printf("enter bank name: ");
