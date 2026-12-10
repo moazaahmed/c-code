@@ -6,7 +6,7 @@ void calculation(int m,int n ,int ar[m][n]){
     for(i=0;i<m;i++){
         rowsum=0;
         for(j=0;j<n;j++){
-            if(i%1==0)
+            if(i%2==0)
             (*(*(ar+i)+j))=(*(*(ar+i)+j))*2;
             else
             (*(*(ar+i)+j))=(*(*(ar+i)+j))*3;
@@ -15,13 +15,18 @@ void calculation(int m,int n ,int ar[m][n]){
         printf("row: %d sum: %d\n",i+1, rowsum);
         totalsum+=rowsum;
     }
-    printf("total sum: %d", totalsum);
-
-    printf("%d\n", totalsum);
-            for(i=0;i<m;i++){
-                for(j=0;j<n;j++){
-                    printf("%d ",(*(*(ar+i)+j)));
-                }
-                printf("\n");
-            }
-        }
+    printf("total sum: %d\n", totalsum);
+}
+int main(){
+    int i,j;
+    int m,n;
+    scanf("%d%d",&m,&n);
+    int ar[m][n];
+    for(i=0;i<m;i++){
+        for(j=0;j<n;j++){
+            scanf("%d",(*(ar+i)+j));
+    }
+ }
+  calculation(m,n,ar);
+  return 0;
+}
