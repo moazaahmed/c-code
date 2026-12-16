@@ -4,11 +4,11 @@ void calculatesumproduct(int *ar,int n){
     int sum=0;
     int product=1;
     for(i=0;i<n;i++){
-        if((*ar+i)%2==0){
-            sum+=(*ar+i);
+        if(*(ar+i)%2==0){
+            sum+=(*(ar+i));
         }
         else
-        product*=(*ar+i);
+        product*=(*(ar+i));
     }
     printf("%d\n%d", sum, product);
 }
