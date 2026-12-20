@@ -56,7 +56,7 @@ int main(){
                 for(k=0;k<banks[i].branches[j].accountcount;k++){
                     printf("account number: %d", banks[i].branches[j].accounts[k].accountnumber);
                     printf("account holder name: %s", banks[i].branches[j].accounts[k].accountholder);
-                    printf("balance: %f", banks[i].branches[j].accounts[k].balance);
+                    printf("balance: %.2f", banks[i].branches[j].accounts[k].balance);
                 }
             }
         }
