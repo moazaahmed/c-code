@@ -1,30 +1,46 @@
 #include<stdio.h>
-#include<stdlib.h>
-void calculation(int ar[],int n){
-    int i;
-    int sum=0;
-    int product=1;
-    for(i=0;i<n;i++){
-        if(ar[i]%2==0){
-            sum+=ar[i];
+
+void calculation(int m,int n,int ar[m][n])
+{
+    int i,j,sum=0,product=1,trace=0;
+    for(i=0;i<m;i++)
+        {
+        for(j=0;j<n;j++)
+        {
+            if(ar[i][j]%2==0)
+            {
+                sum=sum+ar[i][j];
+            }
+            else
+            {
+                product=product*ar[i][j];
+            }
+
+            if(i==j)
+            {
+                trace=trace+ar[i][j];
+            }
         }
-        else
-        product*=ar[i];
     }
-    float avg=(float)sum/n;
-    printf("%d\n%d\n%.2f", sum, product, avg);
+    printf("Even sum = %d\n",sum);
+    printf("Odd product = %d\n",product);
+    printf("Trace = %d\n",trace);
 }
-int main(){
-    int i,n;
-    scanf("%d",&n);
-    int *ar;
-    ar=(int*)malloc(n*sizeof(int));
-    if(ar==NULL)
-    return 0;
-    for(i=0;i<n;i++){
-        scanf("%d",&ar[i]);
+
+int main()
+{
+    int m,n;
+    printf("enter rows and columns: ");
+    scanf("%d%d",&m,&n);
+    int ar[m][n];
+    int i,j;
+    for(i=0;i<m;i++)
+    {
+        for(j=0;j<n;j++)
+        {
+            scanf("%d",&ar[i][j]);
+        }
     }
-    calculation(ar, n);
-    free(ar);
+    calculation(m,n,ar);
     return 0;
 }
