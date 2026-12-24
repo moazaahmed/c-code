@@ -6,10 +6,10 @@ void calculation(int m,int n ,int ar[m][n]){
     for(i=0;i<m;i++){
         rowsum=0;
         for(j=0;j<n;j++){
-            if(i%2==0)
-            (*(*(ar+i)+j))=(*(*(ar+i)+j))*2;
-            else
+            if((i+1)%2==0)
             (*(*(ar+i)+j))=(*(*(ar+i)+j))*3;
+            else
+            (*(*(ar+i)+j))=(*(*(ar+i)+j))*2;
             rowsum+=(*(*(ar+i)+j));
         }
         printf("row: %d sum: %d\n",i+1, rowsum);
