@@ -4,11 +4,11 @@ void calculation(int *ar, int n){
     int minimum=*ar;
     int sum=0;
     for(int i=0;i<n;i++){
-        if((*ar+i)>maximum)
+        if(*(ar+i)>maximum)
         maximum=*(ar+i);
-        else if((*ar+i)<minimum)
-        minimum=(*ar+i);
-        sum+=(*ar+i);
+        else if(*(ar+i)<minimum)
+        minimum=*(ar+i);
+        sum+=*(ar+i);
     }
     float average=(float)sum/n;
     printf("%d\n%d\n%.2f", maximum, minimum, average);
