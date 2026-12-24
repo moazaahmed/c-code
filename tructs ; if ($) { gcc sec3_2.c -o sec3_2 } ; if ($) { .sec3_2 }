@@ -1,0 +1,290 @@
+[33mcommit cbe1b6e5613de1381ac7f83edce05d0630fa5d0b[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Mon Dec 21 20:14:59 2026 +0600
+
+    correction
+
+[33mcommit 800929a08c8d3adb4c1f9744a37af06e9dfe8717[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sun Dec 20 20:12:02 2026 +0600
+
+    Create sec5_2.c
+
+[33mcommit 853bd704428cf72fe02e33bd41476db4deffd3fc[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sun Dec 20 20:11:59 2026 +0600
+
+    Create sec5_1.c
+
+[33mcommit ef8c714e043b5e9454d410deae1abda18cfeee18[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sun Dec 20 18:57:47 2026 +0600
+
+    Create sec6_3.c
+
+[33mcommit 2a5cf1e266bdcb3f70abb11f765a88abb62b64fc[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sun Dec 20 18:57:41 2026 +0600
+
+    Create sec6_2.c
+
+[33mcommit 04dd901f33d2c14a30256ec2d7d22de816e7897c[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sun Dec 20 18:57:36 2026 +0600
+
+    Create sec6_1.c
+
+[33mcommit be2caed438640d2b18154458c6c8fcf31d9b892a[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sun Dec 20 18:57:10 2026 +0600
+
+    Update sec4_2.c
+
+[33mcommit c52a8899e47c0374f02b359368e3d512b317309c[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sat Dec 19 18:32:31 2026 +0600
+
+    Create sec4_2.c
+
+[33mcommit 39d5cf6852e2ad423d750b7d586448a8919ad9c4[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sat Dec 19 18:32:24 2026 +0600
+
+    Create sec4_1.c
+
+[33mcommit 4aa1b7223b8429dab7ea788c0c4ffd48d4ea4b22[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sat Dec 19 18:32:16 2026 +0600
+
+    Create sec3_3.c
+
+[33mcommit a34013e9240c6fca6083477728fdaeb843204353[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sat Dec 19 18:32:05 2026 +0600
+
+    Create sec3_1.c
+
+[33mcommit c1c302e5461b4149692c0ed5311706b10725eec6[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Wed Dec 16 18:41:00 2026 +0600
+
+    Create sec1_4.c
+
+[33mcommit b19e63a53050f7d3c2cfd85d83ad0c57cd64a440[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Wed Dec 16 18:40:56 2026 +0600
+
+    Create sec2_4.c
+
+[33mcommit c360a971388a6c6d35f660640dcf030389c52acc[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Wed Dec 16 18:40:50 2026 +0600
+
+    Update sec2_3.c
+
+[33mcommit 582717e318d062c9e34e2ff6c716c371868dc2a7[m
+Merge: 3e60042 ea25cfe
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Wed Dec 16 16:02:49 2026 +0600
+
+    Merge branch 'main' of https://github.com/moazaahmed/c-code
+
+[33mcommit 3e60042af04b27035725dc7c6c81944760712988[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Wed Dec 16 16:02:38 2026 +0600
+
+    Create sec2_3.c
+
+[33mcommit 0beb5dba8b47f1252cc118a36b39fe9ef366aa65[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Wed Dec 16 16:02:34 2026 +0600
+
+    Create sec2_2.c
+
+[33mcommit 3714504a9c0fb3a0692e672786ddb730318bd6e3[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Wed Dec 16 16:02:30 2026 +0600
+
+    Create sec2_1.c
+
+[33mcommit ea25cfef7353f63ed188c8c70c9dea82b57c5eec[m
+Author: Moaz Ahmed <moazpatowary@gmail.com>
+Date:   Wed Dec 16 12:12:28 2026 +0600
+
+    Update sheet1.c
+
+[33mcommit d8db47e5e207b3baaf18c41533d975b65a95fc77[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sat Dec 12 11:36:18 2026 +0600
+
+    Create sheet4.c
+
+[33mcommit 5a8a26ec60bc21a8bb35d4e1f81a1a3489a8d123[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sat Dec 12 11:36:11 2026 +0600
+
+    Create sheet3.c
+
+[33mcommit 02c5cc903aa7668a28f8e18150fa80e9820492d0[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sat Dec 12 11:36:06 2026 +0600
+
+    Create sheet2.c
+
+[33mcommit 9cebf21a104cd3689b4b467a5b7a9b8eab3f9d90[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sat Dec 12 11:35:52 2026 +0600
+
+    Create sheet1.c
+
+[33mcommit bfdd5c4a6562d976e7f94dc79a13531119256b7b[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sat Dec 12 11:35:40 2026 +0600
+
+    Create sheet4.c
+
+[33mcommit 1b652e783d00f1e85622453b20d39b1ad6b82bec[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Thu Dec 10 19:16:40 2026 +0600
+
+    new addition
+
+[33mcommit f279b471fe3ad8aa5b235baff42689c7b9fd858a[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Thu Dec 10 18:56:41 2026 +0600
+
+    new addition
+
+[33mcommit b25f2145f174943af2896a4487513cc9e48bb330[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Thu Dec 10 17:10:42 2026 +0600
+
+    Update sheet5.c
+
+[33mcommit 4476ba5155e3e42ce2952c482194ed2a082f15a6[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Thu Dec 10 17:06:52 2026 +0600
+
+    Create sheet5.c
+
+[33mcommit f2926a4826ef2fc356ebdc574d69bf0a7fbbfa9f[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Thu Dec 10 17:06:41 2026 +0600
+
+    Create sheet4.c
+
+[33mcommit fbd0979d3a3619d8bdfdabc4992e87492483367e[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Thu Dec 10 17:06:30 2026 +0600
+
+    Create sheet3.c
+
+[33mcommit 6fed1c80ad4fdc69e9fb5a610b0044a66f56305b[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Thu Dec 10 17:06:21 2026 +0600
+
+    Create sheet2.c
+
+[33mcommit 404423cc8d8875cc6e2a9b1470eaedc1dcd54e8f[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Thu Dec 10 17:06:13 2026 +0600
+
+    Create sheet1.c
+
+[33mcommit 5f3441928075bcdf33d8b5866118592d3a5fc71e[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Wed Dec 9 19:41:01 2026 +0600
+
+    new addition
+
+[33mcommit 866af24bbe0a6ab97f70cd172443dab218c3d307[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Wed Dec 9 19:40:41 2026 +0600
+
+    new addition
+
+[33mcommit ebf4db48c3644c14facfcb8f100a6cddfd91334f[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Tue Dec 8 20:16:45 2026 +0600
+
+    Update sheetsec4(2).c
+
+[33mcommit 39e6543079db4b07d6100786d55b53d73d9acd90[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Tue Dec 8 20:03:25 2026 +0600
+
+    Create sheetsec4(2).c
+
+[33mcommit 6182cdfce997201ba018c7e728d144f7a3bbca6b[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Mon Dec 7 19:06:23 2026 +0600
+
+    Update .gitignore
+
+[33mcommit 827d29fc891d5658a8a30a6a3fd6212cddb5c892[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Mon Dec 7 19:06:20 2026 +0600
+
+    Create sheet7.c
+
+[33mcommit 995e205980c20d46f4f8bdfba093b6ec1d03d7d7[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Mon Dec 7 19:06:16 2026 +0600
+
+    Create sheet6.c
+
+[33mcommit a7b17bfd27d5c5eafa1bc8c5ca8fd36ba35cf308[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sat Dec 5 18:55:58 2026 +0600
+
+    Create sheet5.c
+
+[33mcommit fe49e60cc1777d812f36136198f736b255a71c4a[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sat Dec 5 18:55:53 2026 +0600
+
+    Create sheet3.c
+
+[33mcommit e2c9ebec33632d4ba1f75fc2b9ded4e14d981b38[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sat Dec 5 18:55:49 2026 +0600
+
+    Create sheet2.c
+
+[33mcommit 552592b62dc1ec93af9f1742524914b67b89f353[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sat Dec 5 18:20:49 2026 +0600
+
+    Create sheet1.c
+
+[33mcommit f5260d60aa8f5154191ef1c47a526cb3b14b2588[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sat Dec 5 18:07:14 2026 +0600
+
+    modification
+
+[33mcommit 2fcb8d94eb3418ec15117858c8d36a56b5f474b1[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Sat Dec 5 18:04:37 2026 +0600
+
+    Create sheet6.c
+
+[33mcommit 56d8eac620745fbe3c1353b0e900fe3bc2c9976d[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Fri Dec 4 19:36:08 2026 +0600
+
+    new addition
+
+[33mcommit 8f3d04ec4f4cb6b667f14b8a325f865538024581[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Fri Dec 4 17:03:15 2026 +0600
+
+    Update practice.c
+
+[33mcommit b761bc6202233d5dd265c7a9c30a5a6446845742[m
+Author: moazpatowary-cpu <moazpatowary@gmail.com>
+Date:   Fri Dec 4 16:42:07 2026 +0600
+
+    q
+
+[33mcommit 05f00b341e69d7293eb
