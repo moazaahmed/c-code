@@ -1,13 +1,10 @@
 #include<stdio.h>
-
 void calculation(int m,int n,int ar[m][n])
 {
     int i,j,max;
-
     for(i=0;i<m;i++)
     {
         max=ar[i][0];
-
         for(j=0;j<n;j++)
         {
             if(ar[i][j]>max)
@@ -18,7 +15,6 @@ void calculation(int m,int n,int ar[m][n])
         printf("Maximum of row %d = %d\n",i+1,max);
     }
 }
-
 int main()
 {
     int m,n,i,j;
@@ -32,8 +28,6 @@ int main()
             scanf("%d",&ar[i][j]);
         }
     }
-
     calculation(m,n,ar);
-
     return 0;
 }
