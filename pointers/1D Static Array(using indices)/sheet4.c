@@ -4,9 +4,9 @@ void modifyarray(int ar[],int n){
     int product[100];
      sum[0]=ar[0];
      product[0]=ar[0];
-    for(int i=0;i<n;i++){
-        sum[i]+=ar[i-1];
-        product[i]*=ar[i-1];
+    for(int i=1;i<n;i++){
+        sum[i]=sum[i-1]+ar[i];
+        product[i]=product[i-1] * ar[i];
     }
     for(int i=0;i<n;i++){
         printf("%d ", sum[i]);
