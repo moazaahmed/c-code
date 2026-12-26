@@ -27,11 +27,11 @@ int main(){
          for(j=0;j<s[i].n;j++){
              printf("\nCourse %d\n", j + 1);
             printf("enter credit: ");
-            scanf("%f",&s[i].c[i].credit);
+            scanf("%f",&s[i].c[j].credit);
              printf("enter gradepoint: ");
-            scanf("%f",&s[i].c[i].gradepoint);
-            totalcredit+=s[i].c[i].credit;
-            totalpoint+=s[i].c[i].credit * s[i].c[i].gradepoint;
+            scanf("%f",&s[i].c[j].gradepoint);
+            totalcredit+=s[i].c[j].credit;
+            totalpoint+=s[i].c[j].credit * s[i].c[j].gradepoint;
             cgpa=totalpoint / totalcredit;
          }
          printf("ID: %d\n", s[i].id);
