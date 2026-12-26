@@ -16,7 +16,7 @@ int main(){
         printf("enter station id: ");
         scanf("%d",&w[i].id);
         for(j=0;j<n;j++){
-            printf("enter temp or day %d: ",j+1);
+            printf("enter temp for day %d: ",j+1);
             scanf("%d",&w[i].temp[j]);
         }
     }
