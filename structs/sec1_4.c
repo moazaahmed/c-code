@@ -47,4 +47,5 @@ int main(){
         printf("Grade:D");
         else
         printf("Grade:F");
+        return 0;
 }
